@@ -1,5 +1,6 @@
 # M2016 Auto Reload (Standalone)
 
+[English Quick Start](README_EN.md)
 M2016「建构」自动装填独立补丁，作者：**Tideworn**。**当前版本：V1.0.1。**
 
 **HELLDIVERS™ 1**（Steam / Windows）的单功能独立补丁：只保留 M2016「建构」开火后松开即自动补弹的逻辑，**完全不依赖、不运行 HellBox**，不改写游戏原文件，生成一次 `<包名>.patch_N` 后直接开游戏生效。
