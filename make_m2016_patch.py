@@ -1,12 +1,6 @@
 """
 M2016 Auto Reload 独立补丁生成脚本。
 
-来源与署名：
-  * 原始自动装填逻辑与环境查询：HalfSugar（半糖）的 HelldiversOptimization
-  * 提取来源框架与打包参考：HellBox（作者 07，MIT License）
-  * LuaJIT 字节码工具：Mike Pall（MIT License）
-  * 独立提取与修改：Tideworn
-
 License: MIT
 
 用法：
