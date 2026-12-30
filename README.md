@@ -4,7 +4,7 @@
 
 M2016「建构」自动装填独立补丁，作者：**Tideworn**。**当前版本：V1.0.1。**
 
-**HELLDIVERS™ 1**（Steam / Windows）的单功能独立补丁：只保留 M2016「建构」开火后松开即自动补弹的逻辑，**完全不依赖、不运行 HellBox**，不改写游戏原文件，生成一次 `<包名>.patch_N` 后直接开游戏生效。
+**HELLDIVERS™ 1**（Steam / Windows）的单功能独立补丁：只保留 M2016「建构」开火后松开即自动补弹的逻辑，完全不依赖、不运行 HellBox，不改写游戏原文件，生成一次 `<包名>.patch_N` 后直接开游戏生效。
 
 > 原始自动装填逻辑来自 **HalfSugar（半糖）** 的 HelldiversOptimization，经 **HellBox（作者 07，MIT）** 收录与转接；本版剥离了 HellBox 和 HelldiversOptimization 的配置、UI与其余模块，仅提取 M2016 单发自动装填并改为独立自安装脚本。
 
